@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepSeek Harness 故障诊断"
+  short_description: "检查 macOS 桌面端启动、插件、工作区和会话异常，保留历史并指导恢复"
+  default_prompt: "使用 $repair-deepseek-harness 先只读诊断 DeepSeek Harness 的异常，说明证据、可能原因和最小恢复步骤。"

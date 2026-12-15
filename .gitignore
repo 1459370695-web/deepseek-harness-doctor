@@ -1,0 +1,17 @@
+/local/
+/reports/
+.dsh/
+*.zstd
+*.jsonl
+*.log
+*.lock
+*.bak
+.env*
+.credentials*
+workspace.json
+cordis*.yml
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
